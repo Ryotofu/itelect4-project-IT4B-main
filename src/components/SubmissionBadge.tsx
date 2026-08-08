@@ -6,11 +6,19 @@ interface SubmissionBadgeProps {
   children?: React.ReactNode;
 }
 
-const SubmissionBadge: React.FC<SubmissionBadgeProps> = ({ submission, children }) => {
+const SubmissionBadge: React.FC<SubmissionBadgeProps> = ({
+  submission,
+  children,
+}) => {
   return (
-    <div className="submission-badge" style={{ border: "1px solid #ccc", padding: "15px", margin: "10px", borderRadius: "8px", backgroundColor: "#1e1e1e", color: "#fff" }}>
-      <p><strong>Repository:</strong> {submission.repoUrl}</p>
-      <p><strong>Evaluation Score:</strong> {submission.score ?? "Not graded yet"}</p>
+    <div className="rounded-lg border border-gray-700 bg-gray-800 p-4 text-white shadow-sm dark:border-gray-600">
+      <p className="text-sm">
+        <strong className="text-gray-300">Repository:</strong> {submission.repoUrl}
+      </p>
+      <p className="text-sm">
+        <strong className="text-gray-300">Evaluation Score:</strong>{" "}
+        {submission.score ?? "Not graded yet"}
+      </p>
       {children}
     </div>
   );
