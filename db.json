@@ -44,6 +44,62 @@
       "repoUrl": "https://github.com/Ryotofu/itelect4-project-IT4B-main",
       "submittedAt": "2026-08-21T07:32:44.723Z",
       "id": "eG_HgrNFm7U"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:12:51.795Z",
+      "id": "9eR-RdJ55mE"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:13:25.537Z",
+      "id": "XBfwX7-l8Fc"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:15:33.851Z",
+      "id": "vBwZyvv3X78"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:17:37.613Z",
+      "id": "eDRUu9lOhic"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:19:56.125Z",
+      "id": "obEz39uM5uw"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:21:28.709Z",
+      "id": "ls4tTn-ZUjc"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:22:04.631Z",
+      "id": "a-YNpmpJ6A0"
+    },
+    {
+      "studentId": 1,
+      "courseCode": "ITELECT4",
+      "repoUrl": "https://github.com/user/my-repo",
+      "submittedAt": "2026-08-29T11:22:13.559Z",
+      "id": "EpGPnHjH-74"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

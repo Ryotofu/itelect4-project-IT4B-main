@@ -9,6 +9,11 @@ import usePrevious from "../hooks/usePrevious";
 import { useUiStore } from "../store/uiStore";
 import { fetchCourses, fetchSubmissions, createSubmission } from "../api/client";
 
+// Shadcn UI Imports for Requirement #11
+import { Button } from "../components/ui/button";
+import { Input } from "../components/ui/input";
+import { Label } from "../components/ui/label";
+
 const student: User = {
   id: 1,
   name: "Juan dela Cruz",
@@ -82,13 +87,17 @@ export function Dashboard() {
         </h2>
       </header>
 
-      <div className="mb-4">
-        <input
+      {/* Shadcn Input & Label on Search */}
+      <div className="mb-4 max-w-sm">
+        <Label htmlFor="search-courses" className="mb-1 block text-sm font-medium">
+          Search Courses
+        </Label>
+        <Input
+          id="search-courses"
           type="text"
           value={searchTerm}
           placeholder="Search courses..."
           onChange={(e) => setSearchTerm(e.target.value)}
-          className="w-full max-w-sm rounded border border-gray-300 p-2 text-sm dark:border-gray-700 dark:bg-gray-800 dark:text-white"
         />
         {previousSearch !== undefined && previousSearch !== searchTerm && (
           <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
@@ -110,33 +119,34 @@ export function Dashboard() {
         ))}
       </div>
 
+      {/* Shadcn Input, Label, and Button on Add Submission */}
       <div className="mt-8 rounded-lg border p-4 dark:border-gray-700">
         <h3 className="mb-2 font-bold text-gray-900 dark:text-white">Add Submission</h3>
-        <div className="flex gap-2">
-          <input
-            type="text"
-            value={repoUrl}
-            onChange={(e) => setRepoUrl(e.target.value)}
-            placeholder="github.com/user/repo"
-            className="w-full max-w-md rounded border p-2 text-sm dark:border-gray-700 dark:bg-gray-800 dark:text-white"
-          />
-          <button
+        <div className="flex gap-2 items-end">
+          <div className="w-full max-w-md">
+            <Label htmlFor="quick-repo" className="mb-1 block text-xs">Repository Link</Label>
+            <Input
+              id="quick-repo"
+              type="text"
+              value={repoUrl}
+              onChange={(e) => setRepoUrl(e.target.value)}
+              placeholder="github.com/user/repo"
+            />
+          </div>
+          <Button
             onClick={handleAddSubmission}
             disabled={addSubmissionMutation.isPending || !repoUrl}
-            className="rounded bg-blue-600 px-4 py-2 text-sm text-white hover:bg-blue-700 disabled:opacity-50"
           >
             {addSubmissionMutation.isPending ? "Adding..." : "Add"}
-          </button>
+          </Button>
         </div>
       </div>
 
+      {/* Shadcn Button for Toggle */}
       <div className="my-6">
-        <button
-          onClick={toggleDetails}
-          className="rounded bg-gray-800 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700 dark:bg-gray-200 dark:text-gray-900"
-        >
+        <Button onClick={toggleDetails} variant="outline">
           {showDetails ? "Hide Submissions" : "Show Submissions"}
-        </button>
+        </Button>
       </div>
 
       {showDetails && (
